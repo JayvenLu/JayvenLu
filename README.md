@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:jayvenlu@qq.com">Email</a>
+  jayvenlu@qq.com
 </p>
 
 ## About Me
