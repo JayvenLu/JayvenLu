@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://jayvenlu.github.io/">Academic Website</a> |
   jayvenlu@qq.com
 </p>
 
