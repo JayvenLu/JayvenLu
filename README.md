@@ -81,11 +81,12 @@ reconstruction and **918 Hz** for image-to-normal-force estimation.
    [Project Page](https://jayvenlu.github.io/gelsplitter3d-website/) |
    [IEEE Paper](https://doi.org/10.1109/IROS60139.2025.11246893)
 
-3. **Xiaofan Lu**, Yuankai Lin, Jiahui Chen, and Hua Yang,<br>
-   **"FasTac: A Curved Vision-Tactile Sensor for High-Fidelity, High-Speed
-   3D Shape and Three-Axis Force Perception."**<br>
-   *Under Review*.<br>
-   [Project Page](https://jayvenlu.github.io/fastac-website/)
+3. **Xiaofan Lu**, Kaiji Huang, Jiahui Chen, Yuankai Lin, Hua Yang, and Zhouping Yin,<br>
+   **"FasTac: A Curved Multispectral Vision-Based Tactile Sensor for
+   High-Speed High-Precision 3D Shape and Force Perception."**<br>
+   arXiv preprint, 2026. Submitted to *IEEE/ASME Transactions on Mechatronics*.<br>
+   [Project Page](https://jayvenlu.github.io/fastac-website/) |
+   [arXiv](https://arxiv.org/abs/2607.28416)
 
 ## Education
 
