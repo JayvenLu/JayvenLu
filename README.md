@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://jayvenlu.github.io/">Academic Website</a> |
-  jayvenlu@qq.com
+  <jayvenlu@qq.com>
 </p>
 
 ## About Me
